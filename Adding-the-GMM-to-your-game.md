@@ -2,7 +2,7 @@
 2. Add the folder into the addons folder in your project (if there is none then make one)
 3. Add the Gmm.tscn scene as an autoload (Go to Project->Project Settings->Autoload->The file icon beside the path input box->Navigate to it and double click->Click the add button to the right of the node name input box)
 
-The mod loader will now function in your game. Everything else is now optional features to give people modding your game better access to changing things
+:star: The mod loader will now function in your game. Everything else is now optional features to give people modding your game better access to changing things
 
 ## Console
 The console is a window that can be pulled up while the game is running to run various commands (ex. the set_data command sets the value of a variable as if a mod had changed it (but it only changes for that session).
