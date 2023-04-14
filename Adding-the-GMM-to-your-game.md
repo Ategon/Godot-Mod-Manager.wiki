@@ -40,6 +40,8 @@ func echo(text: String, help = "Prints out the given text to the console", alias
 test
 > e aasfasoifnaisf
 aasfasoifnaisf
+> echo
+Not enough arguments! 1 argument expected
 > help echo
 echo [text]
 Prints out the given text to the console
