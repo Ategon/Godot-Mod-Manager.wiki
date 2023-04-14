@@ -56,6 +56,34 @@ In your game you can define variables in txt files in a certain way to be read i
 
 To start first make a folder called `parts` in your project. In this folder you can make other folders to make categories (and then nested folders in those, etc.). You can make a txt file anywhere and call it whatever you want. The name will become a category to then access the variables inside of it.
 
-To create variables in a txt file read [INSERT WIKI HERE]
+To create variables in a txt file just make key value pairs separated by a colon and then a space. Each variable is on a new line
+```
+movement-speed: 400
+jump-height: 200
+```
 
-[To be added]
+To make comments just write a string on a new line without any colon in it and without any indenting. Note: it is recommended to lead comments with a symbol such as % to improve readability.
+
+To make arrays of values just do the name of the array followed by opening and closing square brackets. Every element of the array must then be on new lines indented one tab out (these can have a colon to make it a key value pair, or a regular value)
+
+```
+%% Attributes
+movement-speed: 400
+jump-height: 200
+colors[]
+	blue
+	red
+	green
+	orange
+```
+
+Inside your game you can then read these values through the data attribute in the Gmm autoload.
+For example if you wanted to get the movement-speed from a file called character1.txt
+```
+var movement_speed = Gmm.data.character1["movement-speed"]
+```
+
+If the character1.txt file was in a folder called characters and the characters folder was in a folder called values
+```
+var movement_speed = Gmm.data.values.characters.character1["movement-speed"]
+```
