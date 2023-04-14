@@ -4,7 +4,7 @@
 
 The mod loader will now function in your game. Everything else is now optional features to give people modding your game better access to changing things
 
-### Console
+## Console
 The console is a window that can be pulled up while the game is running to run various commands (ex. the set_data command sets the value of a variable as if a mod had changed it (but it only changes for that session).
 
 The commands available can also be extended by you or the modders to give commands specific to your game or to the mods.
@@ -13,10 +13,10 @@ To enable the console just add a new input action called `console` and assign it
 
 The console will now be able to be opened in game by using that key. To see a list of all available commands type help
 
-### Commands
+## Commands
 [To be added]
 
-### Data
+## Data
 In your game you can define variables in txt files in a certain way to be read in by the manager, and then modders can then change those variables to easily allow tweaking the behaviour of things. (Also images, scripts)
 
 To start first make a folder called `parts` in your project. In this folder you can make other folders to make categories (and then nested folders in those, etc.). You can make a txt file anywhere and call it whatever you want. The name will become a category to then access the variables inside of it.
