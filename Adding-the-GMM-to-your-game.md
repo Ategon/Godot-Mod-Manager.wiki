@@ -1,3 +1,5 @@
+## Installation Instructions
+
 1. Download the most recent release of the GMM from https://github.com/Ategon/Godot-Mod-Manager/releases
 2. Add the folder into the addons folder in your project (if there is none then make one)
 3. Add the Gmm.tscn scene as an autoload (Go to Project->Project Settings->Autoload->The file icon beside the path input box->Navigate to it and double click->Click the add button to the right of the node name input box)
