@@ -29,6 +29,8 @@ To create commands first make a folder in your project called `parts`. Inside th
 
 Example:
 ```gdscript
+extends Resource
+
 func echo(text: String, help = "Prints out the given text to the console", alias = ["e"]):
 	return text
 ```
