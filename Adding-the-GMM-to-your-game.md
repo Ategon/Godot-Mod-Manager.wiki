@@ -13,7 +13,7 @@ The commands available can also be extended by you or the modders to give comman
 
 To enable the console just add a new input action called `console` and assign it a key (Go to Project->Project Settings->Input Map->Type `console` into the add new action box->Click Add->Click the plus beside the new console action that was created->Set the key you want to open the console)
 
-The console will now be able to be opened in game by using that key. To see a list of all available commands type help
+The console will now be able to be opened in game by using that key. To see a list of all available commands type help in the console
 
 ## Commands
 Note this is only relevant if you have enabled the console as shown above.
