@@ -9,7 +9,7 @@ The console is a window that can be pulled up while the game is running to run v
 
 The commands available can also be extended by you or the modders to give commands specific to your game or to the mods.
 
-To enable the console just add a new input action called `console` and assign it a key (Go to Project->Project Settings->Input Map->Type console input the add new action box->Click Add->Click the plus beside the new console action that was created->Set the key you want to open the console)
+To enable the console just add a new input action called `console` and assign it a key (Go to Project->Project Settings->Input Map->Type `console` into the add new action box->Click Add->Click the plus beside the new console action that was created->Set the key you want to open the console)
 
 The console will now be able to be opened in game by using that key. To see a list of all available commands type help
 
