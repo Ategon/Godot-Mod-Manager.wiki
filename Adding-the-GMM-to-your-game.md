@@ -6,6 +6,8 @@
 
 :star: The mod loader will now function in your game. Everything else is now optional features to give people modding your game better access to changing things
 
+---
+
 ## Console
 The console is a window that can be pulled up while the game is running to run various commands (ex. the set_data command sets the value of a variable as if a mod had changed it (but it only changes for that session).
 
