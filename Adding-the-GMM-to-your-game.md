@@ -14,7 +14,36 @@ To enable the console just add a new input action called `console` and assign it
 The console will now be able to be opened in game by using that key. To see a list of all available commands type help
 
 ## Commands
-[To be added]
+Note this is only relevant if you have enabled the console as shown above.
+
+You can create commands to allow players and modders to change things while a game is running (ex. enabling or disabling a speedrun timer, teleporting to a certain room, etc.)
+
+To create commands first make a folder in your project called `parts`. Inside this folder make a file called commands.gd and open it up to be edited. Delete all of the current contents of the file and at the top of the file write `extends Resource`. Inside of this file you can define functions which will correspond to the commands ran in the console. 
+
+- The name of the function will be the name of the command
+- The arguments of the function will be arguments passed into the command (space delimited in the console). You can show what type the arguments should be to only accept values of that type that were entered in and you can set default values if its not necessary for that argument to be given.
+- The contents of the function will be ran when somebody uses the command. 
+- The return value of the function must be a string corresponding to the output that gets sent to the console after the command was ran. This supports BBCode if you want to color certain words or make things fancy. You can have returns multiple times in the function if theres different possible console outputs or if you want to output things such as errors.
+- At the end of your function arguments you can define an argument called help and assign it a default value corresponding to help text for the command (Will be outputted when someone runs the help command and then the command name as an argument)
+- At the end of your function arguments you can define an argument called alias and assign it a default value of either an array of strings or a string for alternative command names that someone can enter into the console instead of your main one
+
+Example:
+```gdscript
+func echo(text: String, help = "Prints out the given text to the console", alias = ["e"]):
+	return text
+```
+
+```
+> echo test
+test
+> e aasfasoifnaisf
+aasfasoifnaisf
+> help echo
+echo [text]
+Prints out the given text to the console
+Alias: e
+```
+
 
 ## Data
 In your game you can define variables in txt files in a certain way to be read in by the manager, and then modders can then change those variables to easily allow tweaking the behaviour of things. (Also images, scripts)
