@@ -16,6 +16,6 @@ The Godot Mod Manager (or GMM for short) is a mod manager built to easily allow 
 - Things in GMM aren't sandboxed as gdscript itself is not sandboxed. Do not use it with any use cases that require sandboxing such as auto downloading things from the internet
 
 ## Tutorial Pages
-[Adding the GMM to your game](https://github.com/Ategon/Godot-Mod-Manager/wiki/Adding-the-GMM-to-your-game)
-Making mods for the GMM (Not made yet)
-Contributing to the GMM (Not made yet)
+- [Adding the GMM to your game](https://github.com/Ategon/Godot-Mod-Manager/wiki/Adding-the-GMM-to-your-game)
+- Making mods for the GMM (Not made yet)
+- Contributing to the GMM (Not made yet)
