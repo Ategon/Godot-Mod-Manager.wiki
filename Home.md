@@ -2,7 +2,7 @@
 The Godot Mod Manager (or GMM for short) is a mod manager built to easily allow players to add mods to games. This was originally made as a modding framework for games I make but its generalized to allow other games to use it as well
 
 ## Main Features
-- Scene and Script overwriting to allow mods to change things such as what is in a scene. Scripts also support extending existing functions by making an overwrite and then calling the parent function
+- Scene and Script overwriting to allow mods to change things such as what is in a scene. Scripts also support extending existing functions by making an overwrite and then calling the parent function through a provided function by the GMM
 - Mod dependency handling
 - Mod profiles for players to easily swap between different groups of mods in game (ex. if you have a group of mods for speedrunning, a group of mods for adding a bunch of new content to the game, etc.)
 - (Optional) Ability to separate variables into txt files to allow mods to easily change them without needing to overwrite a script
